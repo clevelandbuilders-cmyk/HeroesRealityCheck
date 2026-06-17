@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reality Check &mdash; Heroes Milwaukee Move</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#111009;
+    --gold:#B8922A;
+    --cream:#F4EFE0;
+    --muted:#7A7260;
+    --card:#1C1A12;
+    --border:#2A2718;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--cream);
+    font-family:'DM Sans',sans-serif;
+    line-height:1.6;
+    padding:28px 18px 80px;
+  }
+  .wrap{max-width:720px;margin:0 auto;}
+  header{
+    text-align:center;
+    border-bottom:1px solid var(--border);
+    padding-bottom:26px;
+    margin-bottom:30px;
+  }
+  header .kicker{
+    color:var(--gold);
+    font-size:.8rem;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+  header h1{
+    font-family:'Playfair Display',serif;
+    font-size:2.1rem;
+    color:var(--cream);
+    margin:10px 0 4px;
+    line-height:1.15;
+  }
+  header .sub{color:var(--muted);font-size:.95rem;}
+
+  .intro{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-left:3px solid var(--gold);
+    border-radius:10px;
+    padding:20px 22px;
+    margin-bottom:34px;
+  }
+  .intro p{margin-bottom:12px;}
+  .intro p:last-child{margin-bottom:0;}
+  .intro strong{color:var(--gold);}
+
+  h2{
+    font-family:'Playfair Display',serif;
+    color:var(--gold);
+    font-size:1.4rem;
+    margin:34px 0 14px;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--border);
+  }
+
+  ul{list-style:none;}
+  li{
+    position:relative;
+    padding-left:22px;
+    margin-bottom:14px;
+  }
+  li::before{
+    content:"";
+    position:absolute;
+    left:0;top:.62em;
+    width:7px;height:7px;
+    background:var(--gold);
+    border-radius:50%;
+  }
+  li strong{color:var(--cream);}
+  .muted{color:var(--muted);}
+
+  .bottomline{
+    background:rgba(184,146,42,.10);
+    border:1px solid var(--gold);
+    border-radius:10px;
+    padding:18px 20px;
+    margin-bottom:10px;
+  }
+  .bottomline .tag{
+    color:var(--gold);font-weight:700;
+    text-transform:uppercase;letter-spacing:.1em;
+    font-size:.78rem;display:block;margin-bottom:6px;
+  }
+
+  .explainer{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:14px 16px;
+    margin:12px 0 4px 22px;
+  }
+  .explainer .row{margin-bottom:10px;}
+  .explainer .row:last-child{margin-bottom:0;}
+  .explainer .label{color:var(--gold);font-weight:700;}
+
+  .sane li::before{background:#6fae5f;}
+  .fair li::before{background:#6fae5f;}
+
+  .checklist{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:8px 6px;
+  }
+  .check{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    padding:13px 14px;
+    border-bottom:1px solid var(--border);
+    cursor:pointer;
+  }
+  .check:last-child{border-bottom:none;}
+  .check input{
+    appearance:none;-webkit-appearance:none;
+    flex:0 0 auto;
+    width:20px;height:20px;
+    margin-top:2px;
+    border:2px solid var(--gold);
+    border-radius:5px;
+    background:transparent;
+    cursor:pointer;
+    position:relative;
+  }
+  .check input:checked{background:var(--gold);}
+  .check input:checked::after{
+    content:"";
+    position:absolute;
+    left:5px;top:1px;
+    width:6px;height:11px;
+    border:solid var(--bg);
+    border-width:0 2px 2px 0;
+    transform:rotate(45deg);
+  }
+  .check span{flex:1;}
+  .check input:checked + span{
+    color:var(--muted);
+    text-decoration:line-through;
+  }
+  .check .q{color:var(--cream);font-weight:500;}
+
+  footer{
+    margin-top:46px;
+    padding-top:20px;
+    border-top:1px solid var(--border);
+    text-align:center;
+    color:var(--muted);
+    font-size:.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Reality Check</div>
+    <h1>Heroes &mdash; The Milwaukee Move</h1>
+    <div class="sub">Mike, read this before you sign anything.</div>
+  </header>
+
+  <div class="intro">
+    <p>I ran your whole ChatGPT conversation past another AI to pressure-test it, and here is the thing you need to understand about tools like ChatGPT: <strong>they tend to be cheerleaders.</strong> When a number is fuzzy, they round it up in your favor. When a risk is real, they mention it once and move on to the exciting part.</p>
+    <p>They are built to be encouraging, so they tell you what you <em>want</em> to hear dressed up as a plan &mdash; and that feels great right up until you have signed a lease and the math catches up with you.</p>
+    <p>None of this is me saying don't move. It is me saying go in with your eyes open, because the version you got was the best-case fantasy. Here is the reality check.</p>
+  </div>
+
+  <div class="bottomline">
+    <span class="tag">Bottom Line</span>
+    The move can work &mdash; but not on this plan or this timeline. The numbers don't currently support it, and the advice you got rounds every uncertainty up.
+  </div>
+
+  <h2>The Dealbreakers</h2>
+  <ul>
+    <li>
+      <strong>Revenue is flat (~$5,400&ndash;6,700/mo) &mdash; and you need to know if that is gross or net before anything else.</strong>
+      <div class="explainer">
+        <div class="row"><span class="label">Gross</span> &mdash; everything that comes in the door <em>before</em> you pay a single bill. The big, exciting number.</div>
+        <div class="row"><span class="label">Net</span> &mdash; what is actually left <em>after</em> rent, utilities, game splits, and every other cost is paid. That is your real income &mdash; the money you actually live on.</div>
+        <div class="row muted">Nobody confirmed which one your $6k is. If it is gross, your real take-home could be a small slice once overhead comes out. Milwaukee rent comes out of the <strong style="color:var(--cream)">net</strong>, not the gross &mdash; so if that net is thin, the move eats it alive. <strong style="color:var(--gold)">Figure out your true net first. Everything depends on it.</strong></div>
+      </div>
+    </li>
+    <li><strong>Milwaukee rent jumps 2&ndash;4x.</strong> Your current $2,000 covers business <em>and</em> home. A Milwaukee space runs ~$3,000/mo (bare warehouse) up to $8,000+/mo (Walker's Point / Bay View) &mdash; before taxes, insurance, and maintenance get added on top.</li>
+    <li><strong>Same revenue, triple the rent, plus a dead zero-revenue stretch during the move.</strong> That is the core problem, and it was treated as a footnote.</li>
+  </ul>
+
+  <h2>The Misleading Parts</h2>
+  <ul>
+    <li><strong>The $450k appraisal is insurance replacement value</strong> &mdash; the most inflated number possible. Used arcade/pinball gear sells for a fraction of that in a real sale, and lenders only lend against a portion of liquidation value. It does <em>not</em> mean you have $450k in firepower.</li>
+    <li><strong>"Can you afford NOT to move?"</strong> That is emotional spin designed to make caution feel like fear. Ignore it.</li>
+    <li><strong>It contradicts itself:</strong> says you need $20&ndash;30k in reserve, then says $13k is enough to go. Both can't be true.</li>
+  </ul>
+
+  <h2>What It Skipped Entirely</h2>
+  <ul>
+    <li><strong>Milwaukee restricts all-ages music venues.</strong> Doing under-21 crowds <em>and</em> alcohol usually requires qualifying as a licensed arts center (stage-size / art requirements). Your crowd skews young &mdash; this is central, and it never came up.</li>
+    <li><strong>Zoning + permits.</strong> A public venue in industrial zoning often needs a conditional use permit &mdash; months of process, not guaranteed. The "open by October" timeline has zero buffer for it.</li>
+  </ul>
+
+  <h2>What's Actually Fair</h2>
+  <ul class="fair">
+    <li>You are not buried in debt &mdash; that part is real.</li>
+    <li>The William school/therapy transition was handled sensibly.</li>
+    <li>The $20&ndash;30k reserve target was correct (it just ignored its own advice after).</li>
+    <li><strong>The pop-up idea is the smart play</strong> &mdash; run monthly arcade/pinball/music events in rented Milwaukee spaces to test demand <em>before</em> signing a lease. Best advice in the whole thing, and it got buried.</li>
+  </ul>
+
+  <h2>The Sane Path</h2>
+  <ul class="sane">
+    <li>Confirm gross vs. net revenue first.</li>
+    <li>Get a real liquidation quote, not the insurance number.</li>
+    <li>Keep Two Rivers open while testing Milwaukee with pop-ups.</li>
+    <li>Don't sign anything until you know what the venue license actually allows for your crowd.</li>
+  </ul>
+
+  <h2>Questions To Answer First</h2>
+  <p class="muted" style="margin-bottom:16px;">Don't sign, don't commit, don't announce anything until every one of these has a real answer. Tap to check them off.</p>
+  <div class="checklist">
+    <label class="check"><input type="checkbox"><span><span class="q">Is your ~$6k/month gross or net?</span> &mdash; the one number everything else hangs on.</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">What is your actual monthly take-home</span> after rent, utilities, game splits, and every cost is paid?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">What does the collection really sell for</span> in an actual liquidation &mdash; not the $450k insurance number?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">What will a Milwaukee space that fits your needs actually cost</span> per month, all-in (base rent + taxes + insurance + maintenance)?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">Can your net income cover that rent</span> with money left to live on &mdash; on day one, before any growth?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">Does the building's zoning allow a public arcade/venue,</span> or do you need a conditional use permit (and how long does that take)?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">Can your under-21 crowd legally be inside if you serve alcohol?</span> What license does Milwaukee require for that, and do you qualify?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">How many weeks will you be closed with zero revenue</span> during the move &mdash; and do you have the cash to survive it?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">Do you have the $20&ndash;30k reserve</span> in hand, or a real plan to get it, before signing a lease?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">What is the plan for Two Rivers</span> &mdash; close it, keep it, or phase out? (Keeping it open while you test Milwaukee is the safe move.)</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">Are William's school and therapy providers lined up</span> in Milwaukee before the move, not after?</span></label>
+    <label class="check"><input type="checkbox"><span><span class="q">How long can you realistically stay at Mom's,</span> and what does housing cost once that runs out?</span></label>
+  </div>
+
+  <footer>
+    Eyes open, not closed. Build from strength, not desperation.
+  </footer>
+
+</div>
+</body>
+</html>
